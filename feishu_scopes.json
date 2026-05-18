@@ -1,0 +1,12 @@
+{
+  "scope_names": [
+    "im:chat:receive",
+    "im:message:send_as_bot",
+    "im:message:send_nonbot",
+    "im:chat:list",
+    "im:chat:members",
+    "im:chat:create",
+    "im:resource:upload",
+    "im:resource:download"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "skill-finder-cn": {
+      "version": "1.0.0",
+      "installedAt": 1772508673449
+    },
+    "self-improving-agent": {
+      "version": "1.0.11",
+      "installedAt": 1772508733463
+    },
+    "openclaw-tavily-search": {
+      "version": "0.1.0",
+      "installedAt": 1773112381106
+    }
+  }
+}

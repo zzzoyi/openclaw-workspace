@@ -1,0 +1,36 @@
+{
+  "permissions": [
+    {
+      "name": "im:chat:receive",
+      "description": "接收消息 - 接收用户发送的消息"
+    },
+    {
+      "name": "im:message:send_as_bot",
+      "description": "以机器人身份发送消息 - 发送文本、图片、卡片等消息"
+    },
+    {
+      "name": "im:message:send_nonbot",
+      "description": "发送消息 - 发送消息到群聊或私聊"
+    },
+    {
+      "name": "im:chat:list",
+      "description": "获取群聊列表 - 获取用户所在的群聊信息"
+    },
+    {
+      "name": "im:chat:members",
+      "description": "获取群成员 - 获取群聊中的成员列表"
+    },
+    {
+      "name": "im:chat:create",
+      "description": "创建群聊 - 创建新群聊"
+    },
+    {
+      "name": "im:resource:upload",
+      "description": "上传资源 - 上传图片、文件等资源"
+    },
+    {
+      "name": "im:resource:download",
+      "description": "下载资源 - 下载图片、文件等资源"
+    }
+  ]
+}

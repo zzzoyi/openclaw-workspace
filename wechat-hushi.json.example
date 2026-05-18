@@ -1,0 +1,7 @@
+{
+  "gateway-client": {
+    "userName": "your-username",
+    "userPwd": "your-password",
+    "token": ""
+  }
+}
